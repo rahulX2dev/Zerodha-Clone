@@ -5,8 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node init && node index.js",
-    "dev": "node init && nodemon index.js",
-    "preinstall": "node dist/setup.js"
+    "dev": "node init && nodemon index.js"
   },
   "author": "",
   "license": "ISC",
